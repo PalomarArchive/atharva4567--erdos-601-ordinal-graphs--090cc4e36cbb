@@ -1,0 +1,18 @@
+name = "Ordinal601"
+version = "0.1.0"
+defaultTargets = ["Solution", "Challenge"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0-rc2"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "OrdinalProof"
+roots = ["Erdos601Approachable", "Erdos601BatchRestore", "Erdos601CausalPlay", "Erdos601ClosedCut", "Erdos601Countable", "Erdos601FiniteSums", "Erdos601ForestRestore", "Erdos601FusionStep", "Erdos601Gluing", "Erdos601Graph", "Erdos601LiveBatches", "Erdos601NullCovering", "Erdos601OmissionProtection", "Erdos601Overlap", "Erdos601ParallelAntichains", "Erdos601PowerExpansion", "Erdos601PrefixCodes", "Erdos601Projection", "Erdos601RegularSchedules", "Erdos601Remainder", "Erdos601RequestClosure", "Erdos601RestoreLive", "Erdos601SafeBatch", "Erdos601ScalarFusion", "Erdos601Schedule", "Erdos601SingularSelection", "Erdos601SingularTheorem", "Erdos601StationarySchedules", "Erdos601Synchronization", "Erdos601TerminalBatch", "Erdos601Theorem", "Erdos601WordArbitrary", "Erdos601WordClassification", "Erdos601WordCompression", "Erdos601WordEncode", "Erdos601WordHead", "Erdos601WordIdeal", "Erdos601WordPetals", "Erdos601WordTest", "Erdos601WordTheorem", "Erdos601WordThreshold", "Erdos601WordUniversal"]

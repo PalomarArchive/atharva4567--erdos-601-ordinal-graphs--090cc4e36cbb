@@ -1,0 +1,8 @@
+Ordinal graph dichotomies
+Original contributions copyright 2026 atharva. Apache-2.0.
+Challenge.lean, Solution.lean and Erdos601WordIdeal.lean adapt the statement from
+google-deepmind/formal-conjectures at 8d74a57aadafa82413b97f04af34c2b363427eef.
+Copyright 2026 The Formal Conjectures Authors. Apache-2.0.
+Scripts, licence, Gem files, ignore rules and CI from PalomarRegistry/PalomarTemplate
+at 2891de4c48955af824969a263d31b25e7a9a1406 (Apache-2.0).
+CI omits template-only tests and docbuild and invokes the verification script via bash.

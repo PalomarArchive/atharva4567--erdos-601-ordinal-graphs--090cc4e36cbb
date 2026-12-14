@@ -1,0 +1,91 @@
+version: "v0.4"
+project:
+  name: "Ordinal graphs, singular remainders and finite words"
+  description: >-
+    For a nonzero limit ordinal of singular cardinality, the infinite path
+    or full order type independent set property holds exactly when the
+    remainder modulo the initial ordinal is zero or has the property.
+    For general limit ordinals, a characterization uses the absence of
+    Katětov reductions from a fixed ideal on finite words for each
+    uncountable regular cardinal to families of sets of smaller order type.
+  authors: ["atharva"]
+  responsible_maintainers: ["atharva"]
+  license: Apache-2.0
+classification:
+  arxiv: [math.LO, math.CO]
+  msc2020: ["03E02", "05C63", "03E05"]
+sources:
+  - title: "Formal Conjectures, Erdős Problem 601"
+    authors: ["The Formal Conjectures Authors"]
+    type: formalization
+    relationship: adapts
+    location: "https://github.com/google-deepmind/formal-conjectures/blob/8d74a57aadafa82413b97f04af34c2b363427eef/FormalConjectures/ErdosProblems/601.lean"
+    license: Apache-2.0
+    note: "Adapts the open statement. The answer and the singular remainder theorem are proposed here. No existing proof is attributed to that file."
+  - title: "Erdős Problem 601"
+    relationship: background
+    location: "https://www.erdosproblems.com/601"
+  - title: "On the combinatorial problems which I would most like to see solved"
+    authors: ["Paul Erdős"]
+    location: "Combinatorica 1 (1981), 25–42, section VII"
+    relationship: background
+  - title: "Martin's Axiom and ordinal graphs: large independent sets or infinite paths"
+    authors: ["Jean A. Larson"]
+    relationship: background
+    location: "https://doi.org/10.1016/0168-0072(90)90015-T"
+  - title: "A diamond example of an ordinal graph with no infinite paths"
+    authors: ["James E. Baumgartner", "Jean A. Larson"]
+    relationship: background
+    location: "https://doi.org/10.1016/0168-0072(90)90013-R"
+  - title: "Large independent sets or infinite paths between ω₂^(ω₁+2) and ω₃"
+    relationship: background
+    location: "https://aixiv.science/abs/aixiv.261211.000004"
+    note: "Related arithmetic-conditional result and normal forest methods. See README for scope."
+related_formalizations:
+  - id: "https://aixiv.science/abs/aixiv.261211.000004"
+    relationship: other
+    note: "Related Lean work on Larson’s Question 4.5 with overlapping proof methods."
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/8d74a57aadafa82413b97f04af34c2b363427eef/FormalConjectures/ErdosProblems/601.lean"
+    relationship: adapts
+    note: "Retains the graph property and value theorem type."
+status:
+  scope: >-
+    Both compared statements concern Ordinal.{0}. The general answer
+    characterizes the property without evaluating every ideal comparison.
+    It does not decide Larson's CH question or universal positivity.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: agent
+      models: ["OpenAI Codex (GPT-6 for submission preparation, earlier model versions not recorded here)"]
+      framework: "OpenAI Codex"
+      tool_setup: "AI-assisted mathematical strategy, Lean proof generation, debugging, reviews and packaging with Lean and Mathlib."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local Windows host and hosted model inference"
+      prompting_notes: "Seek a noncircular classification, check inherited order types, audit hidden assumptions and isolate unresolved CH implications."
+  spend_usd: "not tracked"
+  notes: "Human-directed research with substantial AI contributions to proofs and exposition. Earlier research included agent investigations. Attribution is not a claim of independent human verification."
+fidelity:
+  divergences: "Supplies a definite predicate for the open answer. Omits database attributes and other variants. Adds a singular specialization. No claim that the criterion decides all remaining comparisons in ZFC."
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: "Internal machine checks and AI-assisted statement audit only. Independent mathematical assessment and registry review pending."
+alignment:
+  namespace: Erdos601
+  statements:
+    - source: "Formal Conjectures 601 value question"
+      lean: Erdos601.erdos_601
+      module: Solution
+      status: proved
+      note: "The proposed answer is fixed in the Challenge."
+    - source: "Singular remainder theorem for the same graph property"
+      lean: Erdos601.erdos_601.variants.singular_case
+      module: Solution
+      status: proved
+      note: "Additional statement, not an existing upstream variant."
+acknowledgements: "Lean, Mathlib, Formal Conjectures, PalomarTemplate, the cited mathematicians and OpenAI Codex. No endorsement implied."
